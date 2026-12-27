@@ -24,7 +24,7 @@ client  <--stdio-->  tripwire  <--stdio-->  real MCP server
                         +-- pin check, static rules, response firewall, audit log
 ```
 
-No runtime dependencies. Pure standard library, Python 3.9 and up, so it drops
+No runtime dependencies. Pure standard library, Python 3.10 and up, so it drops
 in front of an MCP server written in any language.
 
 ---

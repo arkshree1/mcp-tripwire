@@ -7,7 +7,7 @@ name = "mcp-tripwire"
 version = "0.1.0"
 description = "Security scanner and runtime proxy for Model Context Protocol servers"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "ARK SHREE" }]
 keywords = ["mcp", "security", "prompt-injection", "ai-agents", "owasp", "llm"]
